@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEGA LU | Estética Facial e Corporal — Especialista em Pele Negra</title>
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <meta
+    name="description"
+    content="NEGA LU | Estética Facial e Corporal. Especialista em pele negra em Rocha Miranda e Deodoro, Rio de Janeiro – RJ. Cuidados faciais e corporais, gordura localizada, estrias, pós-operatório, hidragloss e massagem relaxante."
+  />
+  <meta property="og:title" content="NEGA LU | Estética Facial e Corporal" />
+  <meta
+    property="og:description"
+    content="Especialista em pele negra em Rocha Miranda e Deodoro – RJ. Atendimento próximo, acolhedor e individualizado."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/hero-retrato.jpg" />
+
+  <!-- Tipografia: Cormorant Garamond (editorial) + Plus Jakarta Sans (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#140F0B',
+            espresso: '#38231E',
+            goldsoft: '#C5A36B',
+            terracotta: '#A65337',
+            nude: '#D8BFA8',
+            offwhite: '#F5EFE7',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* BASE */
+    body {
+      background-color: #140F0B;
+      color: #F5EFE7;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    /* ANIMAÇÃO DE REVELAÇÃO AO ROLAR */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-item {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    /* COMPONENTES */
+
+    /* Botão pílula dourado */
+    .btn-pill-gold {
+      background-color: #C5A36B;
+      color: #140F0B;
+      border-radius: 9999px;
+      transition: background-color 0.22s ease, transform 0.22s ease, opacity 0.22s ease;
+    }
+
+    .btn-pill-gold:hover {
+      background-color: #d3b582;
+      transform: translateY(-1px);
+    }
+
+    .btn-pill-gold:active {
+      transform: translateY(0);
+    }
+
+    /* Selo circular discreto */
+    .seal-circle {
+      width: 44px;
+      height: 44px;
+      border-radius: 9999px;
+      border: 1px solid rgba(197, 163, 107, 0.45);
+      background-color: rgba(20, 15, 11, 0.72);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #D8BFA8;
+    }
+
+    /* Accordion (FAQ) */
+    .accordion-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.28s ease;
+    }
+
+    .accordion-item[data-open="true"] .accordion-panel {
+      grid-template-rows: 1fr;
+    }
+
+    .accordion-inner {
+      overflow: hidden;
+    }
+  </style>
+</head>
+
+<body class="bg-obsidian text-offwhite antialiased selection:bg-goldsoft selection:text-obsidian">
+
+  <!-- Barra de progresso de leitura -->
+  <div
+    id="reading-progress"
+    aria-hidden="true"
+    class="fixed top-0 left-0 z-50 h-[2px] w-0 bg-goldsoft transition-[width] duration-75"
+  ></div>
+
+  <!-- 1. HEADER E NAVEGAÇÃO -->
+  <header
+    id="topo"
+    class="fixed top-0 left-0 right-0 z-40 border-b border-goldsoft/15 bg-obsidian/95 backdrop-blur-sm"
+  >
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-10">
+
+      <!-- Marca -->
+      <a
+        href="#inicio"
+        class="group flex items-center gap-3 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-goldsoft"
+      >
+        <span class="seal-circle h-9 w-9 text-xs font-medium tracking-widest text-goldsoft">NL</span>
+        <span class="leading-tight">
+          <span class="block font-editorial text-lg font-medium tracking-wide text-offwhite sm:text-xl">
+            NEGA LU
+          </span>
+          <span class="block text-[10px] font-medium uppercase tracking-[0.18em] text-nude/85">
+            Estética Facial e Corporal
+          </span>
+        </span>
+      </a>
+
+      <!-- Navegação desktop -->
+      <nav aria-label="Navegação principal" class="hidden lg:flex lg:items-center lg:gap-7">
+        <a href="#inicio" class="text-[11px] font-medium uppercase tracking-[0.16em] text-offwhite/85 transition-colors hover:text-goldsoft">Início</a>
+        <a href="#especialidade" class="text-[11px] font-medium uppercase tracking-[0.16em] text-offwhite/85 transition-colors hover:text-goldsoft">Especialidade</a>
+        <a href="#tratamentos" class="text-[11px] font-medium uppercase tracking-[0.16em] text-offwhite/85 transition-colors hover:text-goldsoft">Tratamentos</a>
+        <a href="#sobre" class="text-[11px] font-medium uppercase tracking-[0.16em] text-offwhite/85 transition-colors hover:text-goldsoft">Sobre</a>
+        <a href="#galeria" class="text-[11px] font-medium uppercase tracking-[0.16em] text-offwhite/85 transition-colors hover:text-goldsoft">Galeria</a>
+        <a href="#unidades" class="text-[11px] font-medium uppercase tracking-[0.16em] text-offwhite/85 transition-colors hover:text-goldsoft">Unidades</a>
+        <a href="#contato" class="text-[11px] font-medium uppercase tracking-[0.16em] text-offwhite/85 transition-colors hover:text-goldsoft">Contato</a>
+      </nav>
+
+      <!-- CTA + botão do menu mobile -->
+      <div class="flex items-center gap-3">
+        <a
+          href="https://wa.me/5521993699297"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-pill-gold hidden px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.16em] sm:inline-flex"
+        >
+          Fale comigo
+        </a>
+
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-goldsoft/35 text-offwhite transition-colors hover:border-goldsoft hover:text-goldsoft focus:outline-none focus-visible:ring-2 focus-visible:ring-goldsoft lg:hidden"
+        >
+          <svg id="icon-hamburger" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="icon-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu mobile (fecha ao selecionar um link) -->
+    <div id="mobile-menu" class="hidden border-t border-goldsoft/15 bg-obsidian px-4 py-5 lg:hidden">
+      <nav aria-label="Navegação mobile" class="flex flex-col space-y-3.5">
+        <a href="#inicio" class="mobile-nav-link py-1.5 text-xs font-medium uppercase tracking-[0.16em] text-offwhite hover:text-goldsoft">Início</a>
+        <a href="#especialidade" class="mobile-nav-link py-1.5 text-xs font-medium uppercase tracking-[0.16em] text-offwhite hover:text-goldsoft">Especialidade</a>
+        <a href="#tratamentos" class="mobile-nav-link py-1.5 text-xs font-medium uppercase tracking-[0.16em] text-offwhite hover:text-goldsoft">Tratamentos</a>
+        <a href="#sobre" class="mobile-nav-link py-1.5 text-xs font-medium uppercase tracking-[0.16em] text-offwhite hover:text-goldsoft">Sobre</a>
+        <a href="#galeria" class="mobile-nav-link py-1.5 text-xs font-medium uppercase tracking-[0.16em] text-offwhite hover:text-goldsoft">Galeria</a>
+        <a href="#unidades" class="mobile-nav-link py-1.5 text-xs font-medium uppercase tracking-[0.16em] text-offwhite hover:text-goldsoft">Unidades</a>
+        <a href="#contato" class="mobile-nav-link py-1.5 text-xs font-medium uppercase tracking-[0.16em] text-offwhite hover:text-goldsoft">Contato</a>
+        <div class="pt-2">
+          <a
+            href="https://wa.me/5521993699297"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mobile-nav-link btn-pill-gold flex w-full items-center justify-center px-5 py-3 text-xs font-semibold uppercase tracking-[0.16em]"
+          >
+            Fale comigo
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 2. HERO -->
+    <section id="inicio" class="relative bg-obsidian pt-24 pb-14 sm:pt-28 lg:pt-32 lg:pb-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+        <div class="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12 lg:gap-8">
+
+          <!-- Texto -->
+          <div class="flex flex-col justify-between lg:col-span-6 lg:pr-4">
+            <div>
+              <div class="mb-5 flex items-center gap-3">
+                <span class="seal-circle" aria-hidden="true">
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="12" cy="12" r="4.5" />
+                    <path d="M12 3v2M12 19v2M3 12h2M19 12h2" />
+                  </svg>
+                </span>
+                <span class="text-[11px] font-medium uppercase tracking-[0.18em] text-nude/80">
+                  Estética Facial e Corporal
+                </span>
+              </div>
+
+              <div class="mb-4 inline-flex items-center gap-2 rounded-full border border-terracotta/50 bg-espresso/60 px-3.5 py-1.5">
+                <span class="h-1.5 w-1.5 rounded-full bg-goldsoft" aria-hidden="true"></span>
+                <span class="text-[10px] font-semibold uppercase tracking-[0.18em] text-nude">
+                  Atendimento Especializado
+                </span>
+              </div>
+
+              <p class="mb-5 text-[11px] font-medium uppercase tracking-[0.18em] text-goldsoft">
+                NEGA LU · ROCHA MIRANDA E DEODORO - RJ
+              </p>
+
+              <h1 class="font-editorial text-4xl font-normal leading-[1.06] tracking-[-0.01em] text-offwhite sm:text-5xl lg:text-[3.55rem] xl:text-[3.85rem]">
+                Especialista em Pele Negra em
+                <span class="italic text-goldsoft">Rocha Miranda e Deodoro.</span>
+              </h1>
+            </div>
+
+            <div class="mt-8 border-t border-goldsoft/15 pt-6 lg:mt-10">
+              <p class="max-w-xl text-sm leading-relaxed text-nude/90 sm:text-[15px]">
+                Cuidado especializado e acolhedor para você se sentir bem na sua pele. Tratamentos de gordura localizada, estrias e pós-operatório, além de cuidados faciais e corporais pensados para você.
+              </p>
+
+              <div class="mt-5 flex flex-wrap items-center gap-4">
+                <a
+                  href="https://wa.me/5521993699297"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2.5 rounded-full border border-goldsoft/60 px-5 py-2.5 text-xs font-medium uppercase tracking-[0.15em] text-goldsoft transition-colors hover:bg-goldsoft hover:text-obsidian"
+                >
+                  <span>Fale comigo pelo WhatsApp</span>
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Grade de fotos: 1 retrato alto + 2 fotos empilhadas -->
+          <div class="relative lg:col-span-6">
+            <div class="grid grid-cols-12 gap-3.5 sm:gap-4">
+
+              <!-- Retrato (esquerda) -->
+              <div class="col-span-7 overflow-hidden rounded-2xl border border-goldsoft/20 bg-espresso">
+                <img
+                  src="img/hero-retrato.png"
+                  alt="Retrato de mulher negra de cabelo cacheado, com brincos dourados e iluminação quente"
+                  width="605"
+                  height="503"
+                  fetchpriority="high"
+                  class="h-[390px] w-full object-cover object-[55%_center] sm:h-[460px] lg:h-[520px]"
+                />
+              </div>
+
+              <!-- Fotos empilhadas (direita) -->
+              <div class="col-span-5 flex flex-col gap-3.5 sm:gap-4">
+
+                <!-- Detalhe: aplicação de hidratante -->
+                <div class="relative h-[188px] overflow-hidden rounded-2xl border border-goldsoft/20 bg-espresso sm:h-[222px] lg:h-[252px]">
+                  <img
+                    src="img/hero-detalhe.jpg"
+                    alt="Mãos aplicando creme hidratante no braço, com pote de vidro âmbar ao lado"
+                    width="576"
+                    height="503"
+                    fetchpriority="high"
+                    class="h-full w-full object-cover object-[62%_center]"
+                  />
+                  <span
+                    class="seal-circle absolute top-3 right-3 h-9 w-9 text-[10px] tracking-widest text-goldsoft"
+                    aria-hidden="true"
+                  >
+                    NL
+                  </span>
+                </div>
+
+                <!-- Espaço de atendimento -->
+                <div class="relative h-[188px] overflow-hidden rounded-2xl border border-goldsoft/20 bg-espresso sm:h-[222px] lg:h-[252px]">
+                  <img
+                    src="img/hero-espaco.jpg"
+                    alt="Sala de atendimento aconchegante com maca, velas e plantas em tons quentes"
+                    width="466"
+                    height="338"
+                    class="h-full w-full object-cover object-[35%_center]"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Botão de rolagem -->
+            <a
+              href="#especialidade"
+              aria-label="Rolar para a seção de especialidade"
+              class="seal-circle mt-4 ml-auto flex h-10 w-10 transition-colors hover:border-goldsoft hover:text-goldsoft lg:mt-3"
+            >
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M6 13l6 6 6-6" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ESPECIALIDADE EM PELE NEGRA -->
+    <section
+      id="especialidade"
+      class="reveal-item border-t border-goldsoft/15 bg-espresso py-16 sm:py-20 lg:py-24"
+    >
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+        <div class="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start lg:gap-12">
+          <div class="lg:col-span-6">
+            <p class="mb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-goldsoft">
+              Especialidade em Pele Negra
+            </p>
+            <h2 class="font-editorial text-3xl font-normal leading-[1.1] text-offwhite sm:text-4xl lg:text-[2.75rem]">
+              Cada pele tem suas particularidades. Seu cuidado também deve ter.
+            </h2>
+          </div>
+
+          <div class="space-y-5 lg:col-span-6">
+            <p class="text-base leading-relaxed text-offwhite">
+              A pele negra possui características próprias e merece atenção especializada. Cada cuidado deve respeitar sua individualidade, considerando as necessidades da sua pele e os tratamentos mais adequados para ela.
+            </p>
+            <p class="text-sm leading-relaxed text-nude/90 sm:text-[15px]">
+              Em peles negras, questões como hiperpigmentação e manchas pós-inflamatórias exigem olhar atento e protocolos escolhidos com critério. Nem todo procedimento serve para qualquer pessoa, e cada escolha considera o momento e a necessidade específica de quem busca o cuidado, sem promessas de resultados garantidos.
+            </p>
+            <div class="pt-2">
+              <a
+                href="https://wa.me/5521993699297"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-goldsoft underline-offset-4 hover:underline"
+              >
+                <span>Fale comigo sobre sua pele</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SERVIÇOS E TRATAMENTOS -->
+    <section
+      id="tratamentos"
+      class="reveal-item border-t border-goldsoft/15 bg-obsidian py-16 sm:py-20 lg:py-24"
+    >
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+        <div class="flex flex-col justify-between gap-6 border-b border-goldsoft/15 pb-8 lg:flex-row lg:items-end">
+          <div class="max-w-2xl">
+            <p class="mb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-goldsoft">
+              Serviços e Tratamentos
+            </p>
+            <h2 class="font-editorial text-3xl font-normal leading-[1.1] text-offwhite sm:text-4xl lg:text-[2.75rem]">
+              Cuidados que respeitam sua pele e valorizam você.
+            </h2>
+            <p class="mt-4 text-sm leading-relaxed text-nude/90 sm:text-[15px]">
+              Conheça os tratamentos da Nega Lu. Um atendimento especializado, humanizado e pensado para cuidar de você de forma individual.
+            </p>
+          </div>
+
+          <!-- Seletor de unidade -->
+          <div class="rounded-2xl border border-goldsoft/25 bg-espresso/60 p-4">
+            <span class="block text-[10px] font-semibold uppercase tracking-[0.18em] text-nude">
+              Selecione a unidade para consulta
+            </span>
+            <div class="mt-2.5 flex gap-2" role="group" aria-label="Selecionar unidade de atendimento">
+              <button
+                type="button"
+                data-unit="Rocha Miranda"
+                class="unit-selector-btn rounded-full border border-goldsoft bg-goldsoft px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-obsidian transition-colors"
+              >
+                Rocha Miranda
+              </button>
+              <button
+                type="button"
+                data-unit="Deodoro"
+                class="unit-selector-btn rounded-full border border-goldsoft/35 bg-transparent px-4 py-2 text-xs font-medium uppercase tracking-[0.12em] text-offwhite transition-colors hover:border-goldsoft"
+              >
+                Deodoro
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cards gerados via JavaScript (7 serviços) -->
+        <div id="services-grid" class="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+    </section>
+
+    <!-- 5. PARA QUEM É -->
+    <section
+      id="para-quem-e"
+      class="reveal-item border-t border-goldsoft/15 bg-espresso py-16 sm:py-20 lg:py-24"
+    >
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+        <div class="max-w-2xl">
+          <p class="mb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-goldsoft">
+            Para Quem É
+          </p>
+          <h2 class="font-editorial text-3xl font-normal leading-[1.1] text-offwhite sm:text-4xl lg:text-[2.75rem]">
+            Seu cuidado começa quando você encontra alguém que entende sua pele.
+          </h2>
+          <p class="mt-4 text-sm leading-relaxed text-nude/90 sm:text-[15px]">
+            A estética da Nega Lu é para mulheres que procuram um atendimento mais próximo, acolhedor e especializado.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+
+          <!-- Bloco 1 -->
+          <article class="flex flex-col overflow-hidden rounded-2xl border border-goldsoft/20 bg-obsidian/70">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-obsidian">
+              <img
+                src="img/para-quem-1-pele-negra.jpg"
+                alt="Perfil de mulher negra de olhos fechados, com a mão no rosto e expressão serena"
+                width="366"
+                height="338"
+                loading="lazy"
+                class="h-full w-full object-cover"
+              />
+            </div>
+            <div class="flex flex-1 flex-col justify-between p-6">
+              <div>
+                <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-goldsoft">
+                  PARA MULHERES DE PELE NEGRA
+                </h3>
+                <p class="mt-3 text-sm leading-relaxed text-nude/90">
+                  Para quem busca atenção às características da pele negra e tratamentos escolhidos com respeito à sua individualidade.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bloco 2 -->
+          <article class="flex flex-col overflow-hidden rounded-2xl border border-goldsoft/20 bg-obsidian/70">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-obsidian">
+              <img
+                src="img/para-quem-2-corpo.jpg"
+                alt="Costas e ombro de mulher negra com a pele hidratada e luminosa, envolta em toalha"
+                width="339"
+                height="338"
+                loading="lazy"
+                class="h-full w-full object-cover"
+              />
+            </div>
+            <div class="flex flex-1 flex-col justify-between p-6">
+              <div>
+                <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-goldsoft">
+                  PARA QUEM DESEJA CUIDAR DO CORPO
+                </h3>
+                <p class="mt-3 text-sm leading-relaxed text-nude/90">
+                  Para quem quer cuidar de regiões corporais, gordura localizada, estrias, pós-operatório ou bem-estar com acompanhamento próximo.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bloco 3 -->
+          <article class="flex flex-col overflow-hidden rounded-2xl border border-goldsoft/20 bg-obsidian/70">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-obsidian">
+              <img
+                src="img/para-quem-3-acolhimento.jpg"
+                alt="Esteticista conversando com uma cliente sorridente em ambiente acolhedor"
+                width="591"
+                height="445"
+                loading="lazy"
+                class="h-full w-full object-cover"
+              />
+            </div>
+            <div class="flex flex-1 flex-col justify-between p-6">
+              <div>
+                <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-goldsoft">
+                  PARA QUEM BUSCA CUIDADO E ACOLHIMENTO
+                </h3>
+                <p class="mt-3 text-sm leading-relaxed text-nude/90">
+                  Para quem valoriza uma conversa direta, escuta atenta e um ambiente acolhedor em Rocha Miranda ou Deodoro.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SOBRE NEGA LU -->
+    <section
+      id="sobre"
+      class="reveal-item border-t border-goldsoft/15 bg-obsidian py-16 sm:py-20 lg:py-24"
+    >
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+        <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+          <div class="lg:col-span-5">
+            <div class="overflow-hidden rounded-2xl border border-goldsoft/25 bg-espresso">
+              <img
+                src="img/sobre-nega-lu.png"
+                alt="Retrato da Nega Lu, esteticista especialista em pele negra"
+                width="600"
+                height="800"
+                loading="lazy"
+                data-fallback="Foto da Nega Lu"
+                class="h-[360px] w-full object-cover sm:h-[420px]"
+              />
+            </div>
+          </div>
+
+          <div class="space-y-5 lg:col-span-7">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-goldsoft">
+              Sobre Nega Lu
+            </p>
+            <h2 class="font-editorial text-3xl font-normal leading-[1.1] text-offwhite sm:text-4xl lg:text-[2.75rem]">
+              Muito prazer, eu sou a Nega Lu!
+            </h2>
+            <p class="text-sm leading-relaxed text-nude/95 sm:text-[15px]">
+              Sou especialista em estética facial e corporal com foco no cuidado da pele negra, atendendo em Rocha Miranda e Deodoro, no Rio de Janeiro. Meu trabalho é oferecer um atendimento próximo, respeitoso e pensado para cada pessoa, sem pressa e com atenção às necessidades reais da sua pele.
+            </p>
+            <p class="text-sm leading-relaxed text-nude/85">
+              Caso deseje acompanhar mais detalhes sobre minha trajetória e bastidores, o conteúdo &ldquo;Quem é Nega Lu&rdquo; pode ser consultado quando disponibilizado no perfil <span class="text-goldsoft">@negaluesteticista</span> ou diretamente na conversa.
+            </p>
+            <div class="pt-2">
+              <a
+                href="https://wa.me/5521993699297"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-pill-gold inline-flex items-center px-6 py-3 text-xs font-semibold uppercase tracking-[0.16em]"
+              >
+                Fale comigo
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. GALERIA DE ATENDIMENTOS E RESULTADOS -->
+    <section
+      id="galeria"
+      class="reveal-item border-t border-goldsoft/15 bg-espresso py-16 sm:py-20 lg:py-24"
+    >
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+        <div class="max-w-2xl">
+          <p class="mb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-goldsoft">
+            Galeria de Atendimentos e Resultados
+          </p>
+          <h2 class="font-editorial text-3xl font-normal leading-[1.1] text-offwhite sm:text-4xl lg:text-[2.6rem]">
+            Registros reais e espaços reservados para inserção posterior.
+          </h2>
+          <p class="mt-4 text-sm leading-relaxed text-nude/90 sm:text-[15px]">
+            Os espaços abaixo estão preparados para receber fotografias reais da Nega Lu em atendimento e de clientes autorizadas, sem uso de imagens de terceiros como resultados próprios.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+
+          <!-- Espaço reservado 01 -->
+          <button
+            type="button"
+            data-lightbox-title="Espaço Reservado — Registro de Atendimento (Nega Lu)"
+            data-lightbox-desc="Espaço reservado para inserção posterior de fotografia real da profissional realizando atendimento."
+            class="lightbox-trigger group flex flex-col justify-between rounded-2xl border border-dashed border-goldsoft/45 bg-obsidian/70 p-6 text-left transition-colors hover:border-goldsoft focus:outline-none focus-visible:ring-2 focus-visible:ring-goldsoft"
+          >
+            <div>
+              <span class="inline-block rounded-full border border-goldsoft/30 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-goldsoft">
+                Espaço Reservado 01
+              </span>
+              <h3 class="mt-4 font-editorial text-2xl text-offwhite">
+                Atendimento em Rocha Miranda ou Deodoro
+              </h3>
+              <p class="mt-2 text-xs leading-relaxed text-nude/85">
+                Espaço reservado para inserção posterior de fotografia real da Nega Lu em atendimento.
+              </p>
+            </div>
+            <span class="mt-6 inline-flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.15em] text-goldsoft">
+              <span>Ampliar visualização</span>
+              <span aria-hidden="true">+</span>
+            </span>
+          </button>
+
+          <!-- Espaço reservado 02 -->
+          <button
+            type="button"
+            data-lightbox-title="Espaço Reservado — Cuidado Facial e Corporal Autorizado"
+            data-lightbox-desc="Espaço reservado para inserção posterior de registro autorizado de acompanhamento ou cuidado estético."
+            class="lightbox-trigger group flex flex-col justify-between rounded-2xl border border-dashed border-goldsoft/45 bg-obsidian/70 p-6 text-left transition-colors hover:border-goldsoft focus:outline-none focus-visible:ring-2 focus-visible:ring-goldsoft"
+          >
+            <div>
+              <span class="inline-block rounded-full border border-goldsoft/30 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-goldsoft">
+                Espaço Reservado 02
+              </span>
+              <h3 class="mt-4 font-editorial text-2xl text-offwhite">
+                Registro de Cuidado Autorizado
+              </h3>
+              <p class="mt-2 text-xs leading-relaxed text-nude/85">
+                Espaço reservado para inserção posterior de fotografia real de cliente autorizada, sem promessa de resultado.
+              </p>
+            </div>
+            <span class="mt-6 inline-flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.15em] text-goldsoft">
+              <span>Ampliar visualização</span>
+              <span aria-hidden="true">+</span>
+            </span>
+          </button>
+
+          <!-- Espaço reservado 03 -->
+          <button
+            type="button"
+            data-lightbox-title="Espaço Reservado — Ambiente e Rotina de Cuidado"
+            data-lightbox-desc="Espaço reservado para inserção posterior de fotografia real do espaço de atendimento ou procedimento."
+            class="lightbox-trigger group flex flex-col justify-between rounded-2xl border border-dashed border-goldsoft/45 bg-obsidian/70 p-6 text-left transition-colors hover:border-goldsoft focus:outline-none focus-visible:ring-2 focus-visible:ring-goldsoft"
+          >
+            <div>
+              <span class="inline-block rounded-full border border-goldsoft/30 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-goldsoft">
+                Espaço Reservado 03
+              </span>
+              <h3 class="mt-4 font-editorial text-2xl text-offwhite">
+                Espaço de Atendimento
+              </h3>
+              <p class="mt-2 text-xs leading-relaxed text-nude/85">
+                Espaço reservado para inserção posterior de registro real do ambiente de atendimento.
+              </p>
+            </div>
+            <span class="mt-6 inline-flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.15em] text-goldsoft">
+              <span>Ampliar visualização</span>
+              <span aria-hidden="true">+</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. DEPOIMENTOS -->
+    <section
+      id="depoimentos"
+      class="reveal-item border-t border-goldsoft/15 bg-obsidian py-16 sm:py-20 lg:py-24"
+    >
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+        <div class="max-w-2xl">
+          <p class="mb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-goldsoft">
+            Depoimentos
+          </p>
+          <h2 class="font-editorial text-3xl font-normal leading-[1.1] text-offwhite sm:text-4xl lg:text-[2.6rem]">
+            Quem recebe cuidado também tem uma história para contar.
+          </h2>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
+          <blockquote class="rounded-2xl border border-goldsoft/20 bg-espresso/55 p-7">
+            <p class="font-editorial text-2xl italic text-offwhite">[INSERIR DEPOIMENTO]</p>
+            <footer class="mt-5 text-xs font-medium uppercase tracking-[0.15em] text-nude">
+              [INSERIR NOME OU IDENTIFICAÇÃO AUTORIZADA]
+            </footer>
+          </blockquote>
+
+          <blockquote class="rounded-2xl border border-goldsoft/20 bg-espresso/55 p-7">
+            <p class="font-editorial text-2xl italic text-offwhite">[INSERIR DEPOIMENTO]</p>
+            <footer class="mt-5 text-xs font-medium uppercase tracking-[0.15em] text-nude">
+              [INSERIR NOME OU IDENTIFICAÇÃO AUTORIZADA]
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. COMO FUNCIONA O ATENDIMENTO -->
+    <section
+      id="como-funciona"
+      class="reveal-item border-t border-goldsoft/15 bg-espresso py-16 sm:py-20 lg:py-24"
+    >
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+        <div class="max-w-2xl">
+          <p class="mb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-goldsoft">
+            Como Funciona o Atendimento
+          </p>
+          <h2 class="font-editorial text-3xl font-normal leading-[1.1] text-offwhite sm:text-4xl lg:text-[2.6rem]">
+            Seu cuidado começa com uma conversa.
+          </h2>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+
+          <!-- Passo 01 -->
+          <div class="rounded-2xl border border-goldsoft/20 bg-obsidian/70 p-7">
+            <div class="flex items-center justify-between">
+              <span class="font-editorial text-3xl text-goldsoft">01</span>
+              <span class="seal-circle h-9 w-9" aria-hidden="true">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="mt-5 text-xs font-semibold uppercase tracking-[0.16em] text-offwhite">
+              01 — ENTRE EM CONTATO
+            </h3>
+            <p class="mt-3 text-sm leading-relaxed text-nude/90">
+              Chame diretamente no WhatsApp para tirar dúvidas iniciais ou consultar informações sobre os tratamentos.
+            </p>
+          </div>
+
+          <!-- Passo 02 -->
+          <div class="rounded-2xl border border-goldsoft/20 bg-obsidian/70 p-7">
+            <div class="flex items-center justify-between">
+              <span class="font-editorial text-3xl text-goldsoft">02</span>
+              <span class="seal-circle h-9 w-9" aria-hidden="true">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="mt-5 text-xs font-semibold uppercase tracking-[0.16em] text-offwhite">
+              02 — CONVERSE SOBRE SUAS NECESSIDADES
+            </h3>
+            <p class="mt-3 text-sm leading-relaxed text-nude/90">
+              Conte o que você busca para sua pele ou corpo, respeitando suas características e particularidades.
+            </p>
+          </div>
+
+          <!-- Passo 03 -->
+          <div class="rounded-2xl border border-goldsoft/20 bg-obsidian/70 p-7">
+            <div class="flex items-center justify-between">
+              <span class="font-editorial text-3xl text-goldsoft">03</span>
+              <span class="seal-circle h-9 w-9" aria-hidden="true">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-4.35-7-11a7 7 0 0 1 14 0c0 6.65-7 11-7 11z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="mt-5 text-xs font-semibold uppercase tracking-[0.16em] text-offwhite">
+              03 — ESCOLHA SUA UNIDADE
+            </h3>
+            <p class="mt-3 text-sm leading-relaxed text-nude/90">
+              Combine o atendimento na unidade mais prática para você: Rocha Miranda ou Deodoro, no Rio de Janeiro.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. LOCALIZAÇÃO E UNIDADES -->
+    <section
+      id="unidades"
+      class="reveal-item border-t border-goldsoft/15 bg-obsidian py-16 sm:py-20 lg:py-24"
+    >
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+        <div class="max-w-2xl">
+          <p class="mb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-goldsoft">
+            Localização e Unidades
+          </p>
+          <h2 class="font-editorial text-3xl font-normal leading-[1.1] text-offwhite sm:text-4xl lg:text-[2.6rem]">
+            Estou mais perto de você!
+          </h2>
+          <p class="mt-4 text-sm leading-relaxed text-nude/90 sm:text-[15px]">
+            Escolha a unidade mais conveniente e venha conhecer meu espaço de atendimento.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-2">
+
+          <!-- Unidade 01 — Rocha Miranda -->
+          <article class="flex flex-col justify-between rounded-2xl border border-goldsoft/25 bg-espresso/60 p-7 sm:p-8">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-goldsoft">
+                UNIDADE 01 — ROCHA MIRANDA
+              </span>
+              <h3 class="mt-2 font-editorial text-3xl text-offwhite">Rocha Miranda</h3>
+              <p class="mt-3 text-sm leading-relaxed text-nude/90">
+                Avenida dos Italianos, 282 - Sala 10, Rocha Miranda, Rio de Janeiro.
+              </p>
+            </div>
+
+            <div class="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Avenida+dos+Italianos,+282+-+Sala+10,+Rocha+Miranda,+Rio+de+Janeiro"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center rounded-full border border-goldsoft/50 px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] text-offwhite transition-colors hover:border-goldsoft hover:text-goldsoft"
+              >
+                Ver no Google Maps
+              </a>
+              <a
+                href="https://wa.me/5521993699297?text=Ol%C3%A1%20Nega%20Lu%2C%20gostaria%20de%20consultar%20atendimento%20na%20unidade%20Rocha%20Miranda."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-pill-gold inline-flex items-center justify-center px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.14em]"
+              >
+                Consultar atendimento nesta unidade
+              </a>
+            </div>
+          </article>
+
+          <!-- Unidade 02 — Deodoro -->
+          <article class="flex flex-col justify-between rounded-2xl border border-goldsoft/25 bg-espresso/60 p-7 sm:p-8">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-goldsoft">
+                UNIDADE 02 — DEODORO
+              </span>
+              <h3 class="mt-2 font-editorial text-3xl text-offwhite">Deodoro</h3>
+              <p class="mt-3 text-sm leading-relaxed text-nude/90">
+                Estrada do Camboatá, nº 70, Deodoro, Rio de Janeiro.
+              </p>
+            </div>
+
+            <div class="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Estrada+do+Camboata,+70,+Deodoro,+Rio+de+Janeiro"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center rounded-full border border-goldsoft/50 px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] text-offwhite transition-colors hover:border-goldsoft hover:text-goldsoft"
+              >
+                Ver no Google Maps
+              </a>
+              <a
+                href="https://wa.me/5521993699297?text=Ol%C3%A1%20Nega%20Lu%2C%20gostaria%20de%20consultar%20atendimento%20na%20unidade%20Deodoro."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-pill-gold inline-flex items-center justify-center px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.14em]"
+              >
+                Consultar atendimento nesta unidade
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. PERGUNTAS FREQUENTES -->
+    <section
+      id="faq"
+      class="reveal-item border-t border-goldsoft/15 bg-espresso py-16 sm:py-20 lg:py-24"
+    >
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-10">
+        <p class="mb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-goldsoft">
+          Perguntas Frequentes
+        </p>
+        <h2 class="font-editorial text-3xl font-normal leading-[1.1] text-offwhite sm:text-4xl">
+          Dúvidas frequentes sobre o atendimento.
+        </h2>
+
+        <!-- Itens gerados via JavaScript (9 perguntas) -->
+        <div
+          id="faq-list"
+          class="mt-8 divide-y divide-goldsoft/20 rounded-2xl border border-goldsoft/20 bg-obsidian/70 px-5 sm:px-7"
+        ></div>
+      </div>
+    </section>
+
+    <!-- 12. CTA FINAL -->
+    <section
+      id="contato"
+      class="reveal-item border-t border-goldsoft/15 bg-obsidian py-16 sm:py-20 lg:py-24"
+    >
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+        <div class="grid grid-cols-1 items-center gap-10 rounded-3xl border border-goldsoft/25 bg-espresso/60 p-7 sm:p-10 lg:grid-cols-12 lg:gap-12">
+
+          <div class="space-y-5 lg:col-span-8">
+            <h2 class="font-editorial text-3xl font-normal leading-[1.1] text-offwhite sm:text-4xl lg:text-[2.85rem]">
+              Sua pele merece cuidado, atenção e acolhimento.
+            </h2>
+            <p class="whitespace-pre-line text-sm leading-relaxed text-nude/95 sm:text-[15px]">
+              Se você procura uma profissional que entende as particularidades da pele negra e valoriza o cuidado individualizado, estou aqui para conversar com você.
+              Quer saber mais sobre os tratamentos ou consultar valores? Será um prazer te atender!
+            </p>
+            <div class="pt-2">
+              <a
+                href="https://wa.me/5521993699297"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-pill-gold inline-flex items-center px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.16em]"
+              >
+                Fale comigo pelo WhatsApp
+              </a>
+            </div>
+            <p class="pt-2 text-xs leading-relaxed text-nude/80">
+              NEGA LU | Estética Facial e Corporal. Especialista em pele negra. Atendimento em Rocha Miranda e Deodoro – RJ.
+            </p>
+          </div>
+
+          <div class="lg:col-span-4">
+            <div class="overflow-hidden rounded-2xl border border-goldsoft/25 bg-obsidian">
+              <img
+                src="img/sobre-nega-lu.png"
+                alt="Retrato de mulher negra sorrindo, com cabelo cacheado e brincos dourados"
+                width="590"
+                height="445"
+                loading="lazy"
+                class="h-72 w-full object-cover object-[60%_center] sm:h-80"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 13. FOOTER -->
+  <footer class="border-t border-goldsoft/20 bg-obsidian pt-14 pb-24 text-sm text-nude/85 sm:pb-14">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+      <div class="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
+
+        <!-- Marca e redes -->
+        <div>
+          <p class="font-editorial text-2xl text-offwhite">NEGA LU | Estética Facial e Corporal</p>
+          <p class="mt-3 text-xs leading-relaxed text-nude/80">
+            Instagram: <span class="text-goldsoft">@negaluesteticista</span>
+            <br />
+            1.661 seguidores · 364 publicações
+          </p>
+          <p class="mt-3 text-xs">
+            WhatsApp:
+            <a
+              href="https://wa.me/5521993699297"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-goldsoft underline-offset-4 hover:underline"
+            >
+              (21) 99369-9297
+            </a>
+          </p>
+        </div>
+
+        <!-- Endereços -->
+        <div class="space-y-3 text-xs leading-relaxed">
+          <p class="font-semibold uppercase tracking-[0.16em] text-offwhite">Unidades</p>
+          <p>
+            <strong class="text-goldsoft">Rocha Miranda:</strong> Avenida dos Italianos, 282 - Sala 10, Rocha Miranda, Rio de Janeiro.
+          </p>
+          <p>
+            <strong class="text-goldsoft">Deodoro:</strong> Estrada do Camboatá, nº 70, Deodoro, Rio de Janeiro.
+          </p>
+        </div>
+
+        <!-- Navegação -->
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.16em] text-offwhite">Navegação</p>
+          <ul class="mt-3 space-y-2 text-xs">
+            <li><a href="#inicio" class="hover:text-goldsoft">Início</a></li>
+            <li><a href="#especialidade" class="hover:text-goldsoft">Especialidade</a></li>
+            <li><a href="#tratamentos" class="hover:text-goldsoft">Tratamentos</a></li>
+            <li><a href="#sobre" class="hover:text-goldsoft">Sobre</a></li>
+            <li><a href="#galeria" class="hover:text-goldsoft">Galeria</a></li>
+            <li><a href="#unidades" class="hover:text-goldsoft">Unidades</a></li>
+            <li><a href="#contato" class="hover:text-goldsoft">Contato</a></li>
+          </ul>
+        </div>
+
+        <!-- Informações legais -->
+        <div class="space-y-3 text-xs">
+          <p class="font-semibold uppercase tracking-[0.16em] text-offwhite">Informações Legais</p>
+          <div class="flex flex-col items-start gap-2">
+            <button
+              id="open-privacy-btn"
+              type="button"
+              class="text-left text-nude/85 underline-offset-4 hover:text-goldsoft hover:underline"
+            >
+              Política de privacidade
+            </button>
+            <button
+              id="open-copyright-btn"
+              type="button"
+              class="text-left text-nude/85 underline-offset-4 hover:text-goldsoft hover:underline"
+            >
+              Aviso de direitos autorais
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-12 border-t border-goldsoft/15 pt-6 text-xs text-nude/70">
+        NEGA LU | Estética Facial e Corporal · Rocha Miranda e Deodoro, Rio de Janeiro – RJ.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ELEMENTOS FLUTUANTES -->
+
+  <!-- Voltar ao topo -->
+  <button
+    id="back-to-top"
+    type="button"
+    aria-label="Voltar ao topo"
+    class="fixed bottom-20 right-4 z-30 hidden h-10 w-10 items-center justify-center rounded-full border border-goldsoft/40 bg-obsidian/90 text-goldsoft transition-all hover:border-goldsoft hover:bg-espresso sm:bottom-6 sm:right-20"
+  >
+    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M6 11l6-6 6 6" />
+    </svg>
+  </button>
+
+  <!-- WhatsApp flutuante -->
+  <a
+    href="https://wa.me/5521993699297"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar com Nega Lu pelo WhatsApp"
+    class="btn-pill-gold fixed bottom-4 right-4 z-30 inline-flex items-center gap-2 px-4 py-3 text-xs font-semibold uppercase tracking-[0.14em] shadow-lg sm:bottom-6 sm:right-6"
+  >
+    <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.75 14.08c-.24.68-1.41 1.3-1.93 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.15-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.59-.36.79-.36.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.39-.44.52-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z" />
+    </svg>
+    <span class="hidden sm:inline">WhatsApp</span>
+  </a>
+
+  <!-- MODAIS -->
+
+  <!-- Lightbox da galeria -->
+  <div
+    id="lightbox-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/90 p-4"
+  >
+    <div class="w-full max-w-lg rounded-2xl border border-goldsoft/35 bg-espresso p-6 sm:p-8">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span class="text-[10px] font-semibold uppercase tracking-[0.18em] text-goldsoft">
+            Galeria · Espaço Reservado
+          </span>
+          <h3 id="lightbox-title" class="mt-2 font-editorial text-2xl text-offwhite"></h3>
+        </div>
+        <button
+          id="lightbox-close"
+          type="button"
+          aria-label="Fechar visualização"
+          class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-goldsoft/35 text-offwhite hover:border-goldsoft hover:text-goldsoft"
+        >
+          ✕
+        </button>
+      </div>
+      <p id="lightbox-desc" class="mt-4 text-sm leading-relaxed text-nude/90"></p>
+      <div class="mt-6 flex justify-end">
+        <a
+          href="https://wa.me/5521993699297"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-pill-gold px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.15em]"
+        >
+          Fale comigo pelo WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal legal (privacidade / direitos autorais) -->
+  <div
+    id="legal-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="legal-modal-title"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/90 p-4"
+  >
+    <div class="w-full max-w-lg rounded-2xl border border-goldsoft/35 bg-espresso p-6 sm:p-8">
+      <div class="flex items-start justify-between gap-4">
+        <h3 id="legal-modal-title" class="font-editorial text-2xl text-offwhite"></h3>
+        <button
+          id="legal-modal-close"
+          type="button"
+          aria-label="Fechar aviso"
+          class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-goldsoft/35 text-offwhite hover:border-goldsoft hover:text-goldsoft"
+        >
+          ✕
+        </button>
+      </div>
+      <p id="legal-modal-body" class="mt-4 text-sm leading-relaxed text-nude/90"></p>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* 1. DADOS */
+      const WHATSAPP_BASE = 'https://wa.me/5521993699297';
+      let selectedUnit = 'Rocha Miranda';
+
+      const SERVICES = [
+        {
+          name: 'DETOX POWER',
+          description: 'O tratamento ideal pra começar a cuidar do corpo. Ajuda a desinchar, ativar a circulação e preparar a pele pra outros tratamentos.',
+        },
+        {
+          name: 'MASSAGEM RELAXANTE',
+          description: 'Massagem pra aliviar a tensão, relaxar o corpo e a mente. Perfeita pra quem tá estressada e precisa de um momento só pra ela.',
+        },
+        {
+          name: ' Striort - Tratamento de Estrias',
+          description: 'Tratamento suavizador de estrias, que ajuda a melhorar a aparência e a textura da pele, deixando ela mais uniforme.',
+        },
+        {
+          name: 'Lipo Não Aspirativa',
+          description: 'Tratamento pra gordura localizada, sem cirurgia e sem corte. Ajuda a modelar o corpo e reduzir medidas na região tratada.',
+        },
+        {
+          name: 'Tratamento para Áreas Escurecidas',
+          description: 'Cuidado específico pra clarear e uniformizar áreas escurecidas como axila, virilha e joelho, com respeito ao seu tom de pele.',
+        },
+        {
+          name: ' Limpeza de Pele Completa',
+          description: 'Limpeza profunda que tira cravos, impurezas e deixa a pele limpa, macia e com viço. Base de qualquer cuidado com a pele.',
+        },
+        {
+          name: ' Tratamentos Terapêuticos',
+          description: 'Atendimento focado em alívio e bem-estar, pra cuidar de dores e tensões com técnicas terapêuticas.',
+        },
+        {
+          name: '  Detox 3D Nega Lu',
+          description: 'O Detox assinatura da Nega Lu. Combinação 3 em 1 pra desinchar, modelar e dar aquele up no corpo antes de um evento ou pra começar a rotina de cuidados.',
+        },
+      ];
+
+      const FAQ_ITEMS = [
+        {
+          question: 'A Nega Lu atende especificamente pele negra?',
+          answer: 'Sim. O atendimento é voltado com atenção especial às características e particularidades da pele negra, respeitando sua individualidade.',
+        },
+        {
+          question: 'Onde ficam as unidades de atendimento?',
+          answer: 'São duas unidades no Rio de Janeiro: Rocha Miranda (Avenida dos Italianos, 282 - Sala 10) e Deodoro (Estrada do Camboatá, nº 70).',
+        },
+        {
+          question: 'Como faço para consultar valores dos tratamentos?',
+          answer: 'Os valores são informados diretamente pelo WhatsApp (21) 99369-9297, conforme o tratamento e a necessidade individual de cada pessoa.',
+        },
+        {
+          question: 'Quais são os horários de funcionamento de cada unidade?',
+          answer: 'A confirmação dos horários de atendimento deve ser feita diretamente com a Nega Lu pelo WhatsApp.',
+        },
+        {
+          question: 'Como funciona o acompanhamento no pós-operatório?',
+          answer: 'É um acompanhamento estético com cuidados direcionados ao período pós-operatório, respeitando as orientações e necessidades de cada cliente; detalhes específicos são alinhados na conversa.',
+        },
+        {
+          question: 'Todo procedimento serve para qualquer tipo ou condição de pele?',
+          answer: 'Não. Cada pele tem suas particularidades e a indicação do cuidado adequado depende de conversa e avaliação prévia com a profissional.',
+        },
+        {
+          question: 'Os tratamentos têm garantia de resultado?',
+          answer: 'Não são prometidos resultados garantidos; cada organismo e cada pele respondem de forma individual.',
+        },
+        {
+          question: 'Como posso agendar ou tirar dúvidas antes de ir?',
+          answer: 'Basta falar diretamente com a Nega Lu pelo WhatsApp (21) 99369-9297 para conversar sobre suas necessidades e escolher a unidade.',
+        },
+        {
+          question: 'Como acompanho o trabalho da Nega Lu nas redes sociais?',
+          answer: 'Pelo perfil oficial no Instagram @negaluesteticista.',
+        },
+      ];
+
+      const LEGAL_TEXTS = {
+        privacy: {
+          title: 'Política de privacidade',
+          body: 'As informações compartilhadas por meio do WhatsApp (21) 99369-9297 são utilizadas exclusivamente para atendimento, esclarecimento de dúvidas e informações sobre os serviços da NEGA LU | Estética Facial e Corporal em Rocha Miranda e Deodoro, Rio de Janeiro – RJ.',
+        },
+        copyright: {
+          title: 'Aviso de direitos autorais',
+          body: 'Conteúdos textuais e identidade da NEGA LU | Estética Facial e Corporal. Registros fotográficos reais da profissional e de clientes autorizadas são inseridos mediante autorização.',
+        },
+      };
+
+      /* 2. IMAGENS */
+      function buildPlaceholder(label) {
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+          <rect width="600" height="800" fill="#38231E"/>
+          <circle cx="300" cy="330" r="90" fill="none" stroke="#C5A36B" stroke-opacity="0.45" stroke-width="2"/>
+          <path d="M150 640 C170 520 430 520 450 640" fill="none" stroke="#C5A36B" stroke-opacity="0.45" stroke-width="2"/>
+          <text x="300" y="730" text-anchor="middle" fill="#D8BFA8" font-family="Georgia, serif" font-size="22" letter-spacing="3">${label}</text>
+        </svg>`;
+        return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+      }
+
+      function initImageFallbacks() {
+        document.querySelectorAll('img[data-fallback]').forEach((img) => {
+          const applyFallback = () => {
+            img.onerror = null;
+            img.src = buildPlaceholder(img.dataset.fallback);
+          };
+          if (img.complete && img.naturalWidth === 0) {
+            applyFallback();
+          } else {
+            img.addEventListener('error', applyFallback, { once: true });
+          }
+        });
+      }
+
+      /* 3. SERVIÇOS + SELETOR DE UNIDADE */
+      function renderServices() {
+        const grid = document.getElementById('services-grid');
+        if (!grid) return;
+
+        grid.innerHTML = SERVICES.map((service) => {
+          const text = `Olá Nega Lu, gostaria de consultar o valor de ${service.name} na unidade ${selectedUnit}.`;
+          const href = `${WHATSAPP_BASE}?text=${encodeURIComponent(text)}`;
+
+          return `
+            <article class="flex flex-col justify-between rounded-2xl border border-goldsoft/20 bg-espresso/55 p-6 transition-colors hover:border-goldsoft/45">
+              <div>
+                <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-goldsoft">
+                  ${service.name}
+                </h3>
+                <p class="mt-3 text-sm leading-relaxed text-offwhite/90">
+                  ${service.description}
+                </p>
+              </div>
+              <div class="mt-6 border-t border-goldsoft/10 pt-4">
+                <a
+                  href="${href}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.13em] text-goldsoft transition-colors hover:text-offwhite"
+                >
+                  <span>Consultar valor no WhatsApp</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      function initUnitSelector() {
+        const ACTIVE_CLASS = 'unit-selector-btn rounded-full border border-goldsoft bg-goldsoft px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-obsidian transition-colors';
+        const INACTIVE_CLASS = 'unit-selector-btn rounded-full border border-goldsoft/35 bg-transparent px-4 py-2 text-xs font-medium uppercase tracking-[0.12em] text-offwhite transition-colors hover:border-goldsoft';
+        const buttons = document.querySelectorAll('.unit-selector-btn');
+
+        buttons.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            selectedUnit = btn.dataset.unit || 'Rocha Miranda';
+            buttons.forEach((b) => {
+              b.className = b.dataset.unit === selectedUnit ? ACTIVE_CLASS : INACTIVE_CLASS;
+            });
+            renderServices();
+          });
+        });
+      }
+
+      /* 4. FAQ (acordeão acessível por teclado) */
+      function initFaq() {
+        const container = document.getElementById('faq-list');
+        if (!container) return;
+
+        container.innerHTML = FAQ_ITEMS.map((item, index) => {
+          const panelId = `faq-panel-${index}`;
+          const btnId = `faq-btn-${index}`;
+          return `
+            <div class="accordion-item py-4" data-open="false">
+              <button
+                id="${btnId}"
+                type="button"
+                aria-expanded="false"
+                aria-controls="${panelId}"
+                class="accordion-trigger flex w-full items-center justify-between gap-4 py-1 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-goldsoft"
+              >
+                <span class="text-sm font-medium text-offwhite sm:text-[15px]">${item.question}</span>
+                <span class="accordion-icon shrink-0 text-lg text-goldsoft" aria-hidden="true">+</span>
+              </button>
+              <div id="${panelId}" role="region" aria-labelledby="${btnId}" class="accordion-panel">
+                <div class="accordion-inner">
+                  <p class="pt-3 pr-6 text-sm leading-relaxed text-nude/90">${item.answer}</p>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        container.querySelectorAll('.accordion-trigger').forEach((trigger) => {
+          trigger.addEventListener('click', () => {
+            const item = trigger.closest('.accordion-item');
+            if (!item) return;
+            const nextState = item.dataset.open !== 'true';
+            item.dataset.open = String(nextState);
+            trigger.setAttribute('aria-expanded', String(nextState));
+            const icon = trigger.querySelector('.accordion-icon');
+            if (icon) icon.textContent = nextState ? '−' : '+';
+          });
+        });
+      }
+
+      /* 5. MENU MOBILE */
+      function initMobileMenu() {
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('icon-hamburger');
+        const iconClose = document.getElementById('icon-close');
+        if (!btn || !menu) return;
+
+        function setMenuState(open) {
+          menu.classList.toggle('hidden', !open);
+          btn.setAttribute('aria-expanded', String(open));
+          if (iconOpen) iconOpen.classList.toggle('hidden', open);
+          if (iconClose) iconClose.classList.toggle('hidden', !open);
+        }
+
+        btn.addEventListener('click', () => {
+          setMenuState(btn.getAttribute('aria-expanded') !== 'true');
+        });
+
+        menu.querySelectorAll('.mobile-nav-link').forEach((link) => {
+          link.addEventListener('click', () => setMenuState(false));
+        });
+      }
+
+      /* 6. MODAIS (lightbox da galeria + avisos legais) */
+      function openModal(modal, focusTarget) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        if (focusTarget) focusTarget.focus();
+      }
+
+      function closeModal(modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      function initLightbox() {
+        const modal = document.getElementById('lightbox-modal');
+        const titleEl = document.getElementById('lightbox-title');
+        const descEl = document.getElementById('lightbox-desc');
+        const closeBtn = document.getElementById('lightbox-close');
+        if (!modal || !titleEl || !descEl || !closeBtn) return;
+
+        let lastFocused = null;
+
+        function close() {
+          closeModal(modal);
+          if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+        }
+
+        document.querySelectorAll('.lightbox-trigger').forEach((trigger) => {
+          trigger.addEventListener('click', () => {
+            lastFocused = trigger;
+            titleEl.textContent = trigger.dataset.lightboxTitle || '';
+            descEl.textContent = trigger.dataset.lightboxDesc || '';
+            openModal(modal, closeBtn);
+          });
+        });
+
+        closeBtn.addEventListener('click', close);
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) close();
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && !modal.classList.contains('hidden')) close();
+        });
+      }
+
+      function initLegalModals() {
+        const modal = document.getElementById('legal-modal');
+        const titleEl = document.getElementById('legal-modal-title');
+        const bodyEl = document.getElementById('legal-modal-body');
+        const closeBtn = document.getElementById('legal-modal-close');
+        if (!modal || !titleEl || !bodyEl || !closeBtn) return;
+
+        function show(key) {
+          titleEl.textContent = LEGAL_TEXTS[key].title;
+          bodyEl.textContent = LEGAL_TEXTS[key].body;
+          openModal(modal, closeBtn);
+        }
+
+        const privacyBtn = document.getElementById('open-privacy-btn');
+        const copyrightBtn = document.getElementById('open-copyright-btn');
+        if (privacyBtn) privacyBtn.addEventListener('click', () => show('privacy'));
+        if (copyrightBtn) copyrightBtn.addEventListener('click', () => show('copyright'));
+
+        closeBtn.addEventListener('click', () => closeModal(modal));
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) closeModal(modal);
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal(modal);
+        });
+      }
+
+      /* 7. EFEITOS DE ROLAGEM */
+      function initScrollEffects() {
+        const progressBar = document.getElementById('reading-progress');
+        const backToTopBtn = document.getElementById('back-to-top');
+
+        function onScroll() {
+          const scrollTop = window.scrollY || document.documentElement.scrollTop;
+          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          const percent = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+
+          if (progressBar) progressBar.style.width = `${percent}%`;
+
+          if (backToTopBtn) {
+            const visible = scrollTop > 420;
+            backToTopBtn.classList.toggle('hidden', !visible);
+            backToTopBtn.classList.toggle('inline-flex', visible);
+          }
+        }
+
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+
+        if (backToTopBtn) {
+          backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        }
+
+        const revealItems = document.querySelectorAll('.reveal-item');
+        if ('IntersectionObserver' in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-visible');
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.1 }
+          );
+          revealItems.forEach((el) => observer.observe(el));
+        } else {
+          revealItems.forEach((el) => el.classList.add('is-visible'));
+        }
+      }
+
+      /* 8. INICIALIZAÇÃO */
+      document.addEventListener('DOMContentLoaded', () => {
+        try {
+          initImageFallbacks();
+          initUnitSelector();
+          renderServices();
+          initFaq();
+          initMobileMenu();
+          initLightbox();
+          initLegalModals();
+          initScrollEffects();
+        } catch (err) {
+          console.error('Erro ao inicializar a página:', err);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
